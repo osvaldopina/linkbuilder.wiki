@@ -1,1 +1,1 @@
-[package](../examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple)
+[package](/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple)
