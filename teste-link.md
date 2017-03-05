@@ -1,0 +1,1 @@
+[package](../repo/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple)
