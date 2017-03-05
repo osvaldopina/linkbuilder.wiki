@@ -1,6 +1,3 @@
-
-# **Documentation**
-
 [**1. Motivation**](#1-motivation)  
 [**2. Classic Link Builder**](#2-classic-link-builder)  
 [**2.1. Methods With Template**](#21-methods-with-template)   
@@ -216,12 +213,12 @@ The following json will be generated:
     }
 }
 ```
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated) you can find the complete code for this example.
 (The files are:
-[controller methods to link to](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/ResourcesRestController.java), 
-[controller using link builder](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/RootRestController.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/BuilderTemplatedApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/builder/templated/BuilderTemplatedApplicationTest.java)
+[controller methods to link to](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/ResourcesRestController.java), 
+[controller using link builder](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/RootRestController.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/templated/BuilderTemplatedApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/builder/templated/BuilderTemplatedApplicationTest.java)
 )
 
 
@@ -262,11 +259,11 @@ Will generate de following json:
     }
 }
 ```
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall) you can find the complete code for this example.
 (The files are:
-[controller with @SelfFromCurrentCall annotation](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/RootRestController.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/EnableSelfFromCurrentCallApplication) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/SelfFromCurrentCallApplicationTest.java)
+[controller with @SelfFromCurrentCall annotation](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/RootRestController.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/EnableSelfFromCurrentCallApplication) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/selffromcurrentcall/SelfFromCurrentCallApplicationTest.java)
 )
 
 ### 3. Creating Links Using Annotations
@@ -391,12 +388,12 @@ The following json will be generated:
 }
 ```
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple) you can find the complete code for this example.
 (The files are:
-[annotated controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/RootRestController.java), 
-[resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/AnnotationControllerSimpleApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/AnnotationControllerSimpleTest.java)
+[annotated controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/RootRestController.java), 
+[resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/AnnotationControllerSimpleApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/simple/AnnotationControllerSimpleTest.java)
 )
 
 
@@ -490,12 +487,12 @@ public class Resource extends ResourceSupport {
 
 
 ```
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple) you can find the complete code for this example.
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/RootRestController.java), 
-[annotated resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/AnnotationControllerSimpleApplication.java) and a 
-[integration test](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/AnnotationResourceSimpleTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/RootRestController.java), 
+[annotated resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/AnnotationControllerSimpleApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/simple/AnnotationResourceSimpleTest.java)
 )
 
 
@@ -636,36 +633,36 @@ and `variables` as parameters
 
 ```
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link) you can find the 
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link) you can find the 
 code that create composed annotations
 (The files are:
-[annotation with all link destintations](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/Destination.java), 
-[composed annotation for @GenerateUriTemplateFor](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyGenerateUriTemplateFor.java), 
-[composed annotation for @Links](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyLinks.java), 
-[composed annotation for @Link](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyLink.java), 
-) and in this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed) you can find the 
+[annotation with all link destintations](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/Destination.java), 
+[composed annotation for @GenerateUriTemplateFor](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyGenerateUriTemplateFor.java), 
+[composed annotation for @Links](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyLinks.java), 
+[composed annotation for @Link](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyLink.java), 
+) and in this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed) you can find the 
 complete code example for a composed annotation used in a controller 
 (The files are:
-[annotated controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/RootRestController.java), 
-[resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/AnnotationControllerComposedApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/AnnotationControllerComposedTest.java)
+[annotated controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/RootRestController.java), 
+[resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/AnnotationControllerComposedApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/AnnotationControllerComposedTest.java)
 )
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link) you can find the 
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link) you can find the 
 code that create composed annotations
 (The files are:
-[annotation with all link destintations](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/Destination.java), 
-[composed annotation for @GenerateUriTemplateFor](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyGenerateUriTemplateFor.java), 
-[composed annotation for @Links](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyLinks.java), 
-[composed annotation for @Link](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyLink.java), 
-) and in this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link) you can find the 
+[annotation with all link destintations](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/Destination.java), 
+[composed annotation for @GenerateUriTemplateFor](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyGenerateUriTemplateFor.java), 
+[composed annotation for @Links](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyLinks.java), 
+[composed annotation for @Link](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyLink.java), 
+) and in this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link) you can find the 
 complete code example for a composed annotation used in a resource
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/RootRestController.java), 
-[anotated resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/AnnotationControllerComposedApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/AnnotationControllerComposedTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/RootRestController.java), 
+[anotated resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/AnnotationControllerComposedApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/AnnotationControllerComposedTest.java)
 )
 
 
@@ -697,54 +694,54 @@ both controllers and resources.
 
 
                     
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple) you can find the complete
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple) you can find the complete
 code for a exemple of a controller annotated with HAL link extension  
 (The files are:
-[annotated controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/RootRestController.java), 
-[resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/HalAnnotationControllerSimpleApplication.java) and a 
-[integration test](examples/src/main/test/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/HalAnnotationControllerSimpleTest.java)
+[annotated controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/RootRestController.java), 
+[resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/HalAnnotationControllerSimpleApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/test/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/simple/HalAnnotationControllerSimpleTest.java)
 )
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple) you can find the complete
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple) you can find the complete
 code for a exemple of a resource annotated with HAL link extension  
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/RootRestController.java), 
-[annotated resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/HalAnnotationControllerSimpleApplication.java) and a 
-[integration test](examples/src/main/test/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/HalAnnotationControllerSimpleTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/RootRestController.java), 
+[annotated resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/HalAnnotationControllerSimpleApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/test/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/simple/HalAnnotationControllerSimpleTest.java)
 )
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link) you can find the 
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link) you can find the 
 code that create composed annotations for HAL links 
 (The files are:
-[annotation with all link destintations](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/Destination.java), 
-[composed annotation for @GenerateUriTemplateFor](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/MyGenerateUriTemplateFor.java), 
-[composed annotation for @HalLinks](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/MyHalLinks.java), 
-[composed annotation for @HalLink](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyHalLink.java), 
-) and in this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed) you can find the 
+[annotation with all link destintations](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/Destination.java), 
+[composed annotation for @GenerateUriTemplateFor](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/MyGenerateUriTemplateFor.java), 
+[composed annotation for @HalLinks](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/link/MyHalLinks.java), 
+[composed annotation for @HalLink](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed/link/MyHalLink.java), 
+) and in this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/controller/composed) you can find the 
 complete code example for a composed annotation used in a controller 
 (The files are:
-[annotated controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/RootRestController.java), 
-[resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/HalAnnotationControllerComposedApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/HalAnnotationControllerComposedApplication.java)
+[annotated controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/RootRestController.java), 
+[resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/HalAnnotationControllerComposedApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/controller/composed/HalAnnotationControllerComposedApplication.java)
 )
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link) you can find the 
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link) you can find the 
 code that create composed annotations for HAL links 
 (The files are:
-[annotation with all link destintations](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/Destination.java), 
-[composed annotation for @GenerateUriTemplateFor](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/MyGenerateUriTemplateFor.java), 
-[composed annotation for @HalLinks](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/MyHalLinks.java), 
-[composed annotation for @HalLink](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyHalLink.java), 
-) and in this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed) you can find the 
+[annotation with all link destintations](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/Destination.java), 
+[composed annotation for @GenerateUriTemplateFor](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/MyGenerateUriTemplateFor.java), 
+[composed annotation for @HalLinks](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/link/MyHalLinks.java), 
+[composed annotation for @HalLink](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed/link/MyHalLink.java), 
+) and in this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/annotation/resource/composed) you can find the 
 complete code example for a composed annotation used in a resource 
 (The files are:
-[annotated controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/RootRestController.java), 
-[resource returned by the controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/Resource.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/HalAnnotationControllerComposedApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/HalAnnotationResourceComposedApplication.java)
+[annotated controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/RootRestController.java), 
+[resource returned by the controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/Resource.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/HalAnnotationControllerComposedApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/hal/annotation/resource/composed/HalAnnotationResourceComposedApplication.java)
 )
 
 ### 5. Extension points
@@ -900,14 +897,14 @@ Note that you just need to include these classes in the spring context so that t
 can create templates for methods that use this type.   
 
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype) you can find the complete code for this example.
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/RootRestController.java), 
-[user defined type](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedType.java), 
-[argument resolver](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeArgumentResolver.java),
-[variable value discover](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeVariableValueDiscover.java),
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/Application.java) and a 
-[integration test](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/RootRestController.java), 
+[user defined type](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedType.java), 
+[argument resolver](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeArgumentResolver.java),
+[variable value discover](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeVariableValueDiscover.java),
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/Application.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/userdefinedtype/UserDefinedTypeTest.java)
 )
 
 
@@ -995,12 +992,12 @@ The following json will be generated:
 }
 ```
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover) you can find the complete code for this example.
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/RootRestController.java), 
-[url base discover](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/FixedUrlBaseUriDiscover.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/Application.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/BaseUriDiscoverExtensionTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/RootRestController.java), 
+[url base discover](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/FixedUrlBaseUriDiscover.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/Application.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/extensions/baseuridiscover/BaseUriDiscoverExtensionTest.java)
 )
 
 ### 5.2.2. Request parts factory
@@ -1099,13 +1096,13 @@ public class Application extends CustomLinkBuilderConfigurer {
 }
 ```
 
-> In this [package](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist) you can find the complete code for this example.
 (The files are:
-[controller](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/RootRestController.java), 
-[Custom reader factory](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/CustomHeaderPartsFactory.java), 
-[Custom reader factory list] (examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/CustomHeaderRequestPartsFactoryList.java), 
-[main class run and configure the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/Application.java) and a 
-[integration test](examples/src/main/test/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/RequestPartsFactoryListTest.java)
+[controller](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/RootRestController.java), 
+[Custom reader factory](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/CustomHeaderPartsFactory.java), 
+[Custom reader factory list] (https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/CustomHeaderRequestPartsFactoryList.java), 
+[main class run and configure the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/Application.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/test/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/RequestPartsFactoryListTest.java)
 )
 
 
