@@ -128,7 +128,7 @@ The following json will be generated:
     }
 }
 ```
-> In this [package](repo/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple) you can find the complete code for this example.
+> In this [package](../repo/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple) you can find the complete code for this example.
 (The files are:
 [controller methods to link to](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/ResourcesRestController.java), 
 [controller using link builder](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/RootRestController.java), 
