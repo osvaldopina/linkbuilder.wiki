@@ -1,1 +1,0 @@
-[package](https://github.com/osvaldopina/linkbuilder/tree/master/examples)
