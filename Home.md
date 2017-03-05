@@ -1,5 +1,4 @@
 
-
 # **Documentation**
 
 [**1. Motivation**](#1-motivation)  
@@ -128,12 +127,12 @@ The following json will be generated:
     }
 }
 ```
-> In this [package](../repo/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple) you can find the complete code for this example.
+> In this [package](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple) you can find the complete code for this example.
 (The files are:
-[controller methods to link to](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/ResourcesRestController.java), 
-[controller using link builder](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/RootRestController.java), 
-[main class run the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/BuilderSimpleApplication.java) and a 
-[integration test](examples/src/test/java/com/github/osvaldopina/linkbuilder/example/builder/simple/BuilderSimpleApplicationTest.java)
+[controller methods to link to](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/ResourcesRestController.java), 
+[controller using link builder](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/RootRestController.java), 
+[main class run the application](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/main/java/com/github/osvaldopina/linkbuilder/example/builder/simple/BuilderSimpleApplication.java) and a 
+[integration test](https://github.com/osvaldopina/linkbuilder/tree/master/examples/src/test/java/com/github/osvaldopina/linkbuilder/example/builder/simple/BuilderSimpleApplicationTest.java)
 )
 
 
@@ -1108,7 +1107,3 @@ public class Application extends CustomLinkBuilderConfigurer {
 [main class run and configure the application](examples/src/main/java/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/Application.java) and a 
 [integration test](examples/src/main/test/com/github/osvaldopina/linkbuilder/example/extensions/requestpartsfactorylist/RequestPartsFactoryListTest.java)
 )
-
-
-
-
